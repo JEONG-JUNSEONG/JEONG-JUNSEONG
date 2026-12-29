@@ -1,16 +1,124 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="250" viewBox="0 0 960 250" role="img" aria-labelledby="title">
-<title id="title">Junseong · Computer Vision · AI Engineering</title>
-<rect x="1" y="1" width="958" height="248" rx="18" fill="#F6F8F5" stroke="#DCE5DD"/>
-<text x="38" y="38" font-family="'Consolas','SFMono-Regular',monospace" font-size="11" font-weight="500" fill="#5C706C" letter-spacing="1.8">JEONG-JUNSEONG</text>
-<text x="38" y="112" font-family="'Segoe UI','Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="58" font-weight="650" fill="#263A3C" letter-spacing="-1.8">JUNSEONG</text>
-<text x="38" y="155" font-family="'Segoe UI','Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" font-size="18" font-weight="600" fill="#64816E" letter-spacing="1.2">COMPUTER VISION  /  AI ENGINEERING</text>
-<text x="38" y="214" font-family="'Consolas','SFMono-Regular',monospace" font-size="10" font-weight="400" fill="#5C706C" letter-spacing="1.8">OBSERVE / UNDERSTAND / BUILD</text>
-<g transform="translate(748 48) scale(1)" fill="none">
-<path d="M0 20V0h20m100 0h20v20m0 100v20h-20M20 140H0v-20" stroke="#64816E" stroke-width="3" stroke-linecap="round"/>
-<path d="M35 0v140M70 0v140M105 0v140M0 35h140M0 70h140M0 105h140" stroke="#DCE5DD" stroke-width="1"/>
-<path d="M18 70c27-38 77-38 104 0-27 38-77 38-104 0Z" fill="#E9F0E8" stroke="#64816E" stroke-width="2"/>
-<circle cx="70" cy="70" r="19" stroke="#64816E" stroke-width="2"/>
-<circle cx="70" cy="70" r="5" fill="#64816E"/>
-</g>
-<text x="748" y="214" font-family="'Consolas','SFMono-Regular',monospace" font-size="9" font-weight="400" fill="#5C706C" letter-spacing="1.0">VISION / SYSTEMS</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="236" viewBox="0 0 960 236" role="img" aria-labelledby="title">
+  <title id="title">Junseong Jeong · Computer Vision and AI Engineering</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".16">
+      <stop stop-color="#f7f9ff"/>
+      <stop offset="1" stop-color="#e7efff"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="236" rx="18" fill="url(#bg)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="50" y="117" font-size="69" font-weight="700" letter-spacing="-3.93" fill="#0d1528">Junseong Jeong<tspan fill="#255aff">.</tspan></text>
+    <text x="52" y="171" font-size="26" letter-spacing="-0.68" fill="#46546f">Computer Vision &amp; AI Engineering</text>
+  </g>
+  <g transform="translate(764 118) scale(0.83) rotate(-25)" stroke-width="1.45" fill="none">
+    <ellipse transform="translate(79.00 0.00) rotate(17.2)" rx="58.00" ry="14.00" stroke="#1754ff"/>
+    <ellipse transform="translate(78.87 3.43) rotate(22.2)" rx="58.00" ry="16.08" stroke="#1753ff"/>
+    <ellipse transform="translate(78.47 6.85) rotate(27.2)" rx="58.00" ry="18.10" stroke="#1752ff"/>
+    <ellipse transform="translate(77.80 10.25) rotate(32.2)" rx="58.00" ry="20.00" stroke="#1851ff"/>
+    <ellipse transform="translate(76.87 13.61) rotate(37.2)" rx="58.00" ry="21.71" stroke="#1850ff"/>
+    <ellipse transform="translate(75.68 16.92) rotate(42.2)" rx="58.00" ry="23.19" stroke="#1850ff"/>
+    <ellipse transform="translate(74.24 20.18) rotate(47.2)" rx="58.00" ry="24.39" stroke="#184fff"/>
+    <ellipse transform="translate(72.54 23.37) rotate(52.2)" rx="58.00" ry="25.28" stroke="#184fff"/>
+    <ellipse transform="translate(70.60 26.48) rotate(57.2)" rx="58.00" ry="25.82" stroke="#184fff"/>
+    <ellipse transform="translate(68.42 29.50) rotate(62.2)" rx="58.00" ry="26.00" stroke="#184fff"/>
+    <ellipse transform="translate(66.00 32.42) rotate(67.2)" rx="58.00" ry="25.82" stroke="#184fff"/>
+    <ellipse transform="translate(63.37 35.23) rotate(72.2)" rx="58.00" ry="25.28" stroke="#184fff"/>
+    <ellipse transform="translate(60.52 37.92) rotate(77.2)" rx="58.00" ry="24.39" stroke="#194fff"/>
+    <ellipse transform="translate(57.46 40.49) rotate(82.2)" rx="58.00" ry="23.19" stroke="#194fff"/>
+    <ellipse transform="translate(54.21 42.92) rotate(87.2)" rx="58.00" ry="21.71" stroke="#1a4fff"/>
+    <ellipse transform="translate(50.78 45.20) rotate(92.2)" rx="58.00" ry="20.00" stroke="#1b4efe"/>
+    <ellipse transform="translate(47.18 47.33) rotate(97.2)" rx="58.00" ry="18.10" stroke="#1c4efe"/>
+    <ellipse transform="translate(43.41 49.29) rotate(102.2)" rx="58.00" ry="16.08" stroke="#1d4efe"/>
+    <ellipse transform="translate(39.50 51.10) rotate(107.2)" rx="58.00" ry="14.00" stroke="#1e4efe"/>
+    <ellipse transform="translate(35.46 52.72) rotate(112.2)" rx="58.00" ry="11.92" stroke="#1f4efd"/>
+    <ellipse transform="translate(31.29 54.17) rotate(117.2)" rx="58.00" ry="9.90" stroke="#204dfd"/>
+    <ellipse transform="translate(27.02 55.44) rotate(122.2)" rx="58.00" ry="8.00" stroke="#224dfd"/>
+    <ellipse transform="translate(22.66 56.52) rotate(127.2)" rx="58.00" ry="6.29" stroke="#234dfc"/>
+    <ellipse transform="translate(18.22 57.41) rotate(132.2)" rx="58.00" ry="4.81" stroke="#254dfc"/>
+    <ellipse transform="translate(13.72 58.10) rotate(137.2)" rx="58.00" ry="3.61" stroke="#264cfc"/>
+    <ellipse transform="translate(9.17 58.60) rotate(142.2)" rx="58.00" ry="2.72" stroke="#284cfb"/>
+    <ellipse transform="translate(4.59 58.90) rotate(147.2)" rx="58.00" ry="2.18" stroke="#2a4bfb"/>
+    <ellipse transform="translate(0.00 59.00) rotate(152.2)" rx="58.00" ry="2.00" stroke="#2c4bfa"/>
+    <ellipse transform="translate(-4.59 58.90) rotate(157.2)" rx="58.00" ry="2.18" stroke="#2e4bfa"/>
+    <ellipse transform="translate(-9.17 58.60) rotate(162.2)" rx="58.00" ry="2.72" stroke="#304af9"/>
+    <ellipse transform="translate(-13.72 58.10) rotate(167.2)" rx="58.00" ry="3.61" stroke="#324af9"/>
+    <ellipse transform="translate(-18.22 57.41) rotate(172.2)" rx="58.00" ry="4.81" stroke="#3449f8"/>
+    <ellipse transform="translate(-22.66 56.52) rotate(177.2)" rx="58.00" ry="6.29" stroke="#3749f8"/>
+    <ellipse transform="translate(-27.02 55.44) rotate(2.2)" rx="58.00" ry="8.00" stroke="#3949f7"/>
+    <ellipse transform="translate(-31.29 54.17) rotate(7.2)" rx="58.00" ry="9.90" stroke="#3b48f7"/>
+    <ellipse transform="translate(-35.46 52.72) rotate(12.2)" rx="58.00" ry="11.92" stroke="#3d48f6"/>
+    <ellipse transform="translate(-39.50 51.10) rotate(17.2)" rx="58.00" ry="14.00" stroke="#3f47f6"/>
+    <ellipse transform="translate(-43.41 49.29) rotate(22.2)" rx="58.00" ry="16.08" stroke="#4247f5"/>
+    <ellipse transform="translate(-47.18 47.33) rotate(27.2)" rx="58.00" ry="18.10" stroke="#4446f5"/>
+    <ellipse transform="translate(-50.78 45.20) rotate(32.2)" rx="58.00" ry="20.00" stroke="#4646f4"/>
+    <ellipse transform="translate(-54.21 42.92) rotate(37.2)" rx="58.00" ry="21.71" stroke="#4846f4"/>
+    <ellipse transform="translate(-57.46 40.49) rotate(42.2)" rx="58.00" ry="23.19" stroke="#4a45f3"/>
+    <ellipse transform="translate(-60.52 37.92) rotate(47.2)" rx="58.00" ry="24.39" stroke="#4d45f3"/>
+    <ellipse transform="translate(-63.37 35.23) rotate(52.2)" rx="58.00" ry="25.28" stroke="#4f44f2"/>
+    <ellipse transform="translate(-66.00 32.42) rotate(57.2)" rx="58.00" ry="25.82" stroke="#5144f2"/>
+    <ellipse transform="translate(-68.42 29.50) rotate(62.2)" rx="58.00" ry="26.00" stroke="#5344f1"/>
+    <ellipse transform="translate(-70.60 26.48) rotate(67.2)" rx="58.00" ry="25.82" stroke="#5443f1"/>
+    <ellipse transform="translate(-72.54 23.37) rotate(72.2)" rx="58.00" ry="25.28" stroke="#5643f0"/>
+    <ellipse transform="translate(-74.24 20.18) rotate(77.2)" rx="58.00" ry="24.39" stroke="#5843f0"/>
+    <ellipse transform="translate(-75.68 16.92) rotate(82.2)" rx="58.00" ry="23.19" stroke="#5a42f0"/>
+    <ellipse transform="translate(-76.87 13.61) rotate(87.2)" rx="58.00" ry="21.71" stroke="#5b42ef"/>
+    <ellipse transform="translate(-77.80 10.25) rotate(92.2)" rx="58.00" ry="20.00" stroke="#5d42ef"/>
+    <ellipse transform="translate(-78.47 6.85) rotate(97.2)" rx="58.00" ry="18.10" stroke="#5e41ef"/>
+    <ellipse transform="translate(-78.87 3.43) rotate(102.2)" rx="58.00" ry="16.08" stroke="#5f41ee"/>
+    <ellipse transform="translate(-79.00 0.00) rotate(107.2)" rx="58.00" ry="14.00" stroke="#6041ee"/>
+    <ellipse transform="translate(-78.87 -3.43) rotate(112.2)" rx="58.00" ry="11.92" stroke="#6141ee"/>
+    <ellipse transform="translate(-78.47 -6.85) rotate(117.2)" rx="58.00" ry="9.90" stroke="#6241ee"/>
+    <ellipse transform="translate(-77.80 -10.25) rotate(122.2)" rx="58.00" ry="8.00" stroke="#6340ed"/>
+    <ellipse transform="translate(-76.87 -13.61) rotate(127.2)" rx="58.00" ry="6.29" stroke="#6440ed"/>
+    <ellipse transform="translate(-75.68 -16.92) rotate(132.2)" rx="58.00" ry="4.81" stroke="#6440ed"/>
+    <ellipse transform="translate(-74.24 -20.18) rotate(137.2)" rx="58.00" ry="3.61" stroke="#6540ed"/>
+    <ellipse transform="translate(-72.54 -23.37) rotate(142.2)" rx="58.00" ry="2.72" stroke="#6540ed"/>
+    <ellipse transform="translate(-70.60 -26.48) rotate(147.2)" rx="58.00" ry="2.18" stroke="#6540ed"/>
+    <ellipse transform="translate(-68.42 -29.50) rotate(152.2)" rx="58.00" ry="2.00" stroke="#059bfa"/>
+    <ellipse transform="translate(-66.00 -32.42) rotate(157.2)" rx="58.00" ry="2.18" stroke="#059bfa"/>
+    <ellipse transform="translate(-63.37 -35.23) rotate(162.2)" rx="58.00" ry="2.72" stroke="#059bfa"/>
+    <ellipse transform="translate(-60.52 -37.92) rotate(167.2)" rx="58.00" ry="3.61" stroke="#059afa"/>
+    <ellipse transform="translate(-57.46 -40.49) rotate(172.2)" rx="58.00" ry="4.81" stroke="#059afa"/>
+    <ellipse transform="translate(-54.21 -42.92) rotate(177.2)" rx="58.00" ry="6.29" stroke="#0599fa"/>
+    <ellipse transform="translate(-50.78 -45.20) rotate(2.2)" rx="58.00" ry="8.00" stroke="#0698fa"/>
+    <ellipse transform="translate(-47.18 -47.33) rotate(7.2)" rx="58.00" ry="9.90" stroke="#0698fa"/>
+    <ellipse transform="translate(-43.41 -49.29) rotate(12.2)" rx="58.00" ry="11.92" stroke="#0697fa"/>
+    <ellipse transform="translate(-39.50 -51.10) rotate(17.2)" rx="58.00" ry="14.00" stroke="#0695fa"/>
+    <ellipse transform="translate(-35.46 -52.72) rotate(22.2)" rx="58.00" ry="16.08" stroke="#0794fa"/>
+    <ellipse transform="translate(-31.29 -54.17) rotate(27.2)" rx="58.00" ry="18.10" stroke="#0793fb"/>
+    <ellipse transform="translate(-27.02 -55.44) rotate(32.2)" rx="58.00" ry="20.00" stroke="#0792fb"/>
+    <ellipse transform="translate(-22.66 -56.52) rotate(37.2)" rx="58.00" ry="21.71" stroke="#0890fb"/>
+    <ellipse transform="translate(-18.22 -57.41) rotate(42.2)" rx="58.00" ry="23.19" stroke="#088efb"/>
+    <ellipse transform="translate(-13.72 -58.10) rotate(47.2)" rx="58.00" ry="24.39" stroke="#098dfb"/>
+    <ellipse transform="translate(-9.17 -58.60) rotate(52.2)" rx="58.00" ry="25.28" stroke="#098bfb"/>
+    <ellipse transform="translate(-4.59 -58.90) rotate(57.2)" rx="58.00" ry="25.82" stroke="#0989fb"/>
+    <ellipse transform="translate(-0.00 -59.00) rotate(62.2)" rx="58.00" ry="26.00" stroke="#0a87fb"/>
+    <ellipse transform="translate(4.59 -58.90) rotate(67.2)" rx="58.00" ry="25.82" stroke="#0a85fb"/>
+    <ellipse transform="translate(9.17 -58.60) rotate(72.2)" rx="58.00" ry="25.28" stroke="#0b83fc"/>
+    <ellipse transform="translate(13.72 -58.10) rotate(77.2)" rx="58.00" ry="24.39" stroke="#0b81fc"/>
+    <ellipse transform="translate(18.22 -57.41) rotate(82.2)" rx="58.00" ry="23.19" stroke="#0c7ffc"/>
+    <ellipse transform="translate(22.66 -56.52) rotate(87.2)" rx="58.00" ry="21.71" stroke="#0d7dfc"/>
+    <ellipse transform="translate(27.02 -55.44) rotate(92.2)" rx="58.00" ry="20.00" stroke="#0d7bfc"/>
+    <ellipse transform="translate(31.29 -54.17) rotate(97.2)" rx="58.00" ry="18.10" stroke="#0e79fc"/>
+    <ellipse transform="translate(35.46 -52.72) rotate(102.2)" rx="58.00" ry="16.08" stroke="#0e76fc"/>
+    <ellipse transform="translate(39.50 -51.10) rotate(107.2)" rx="58.00" ry="14.00" stroke="#0f74fd"/>
+    <ellipse transform="translate(43.41 -49.29) rotate(112.2)" rx="58.00" ry="11.92" stroke="#0f72fd"/>
+    <ellipse transform="translate(47.18 -47.33) rotate(117.2)" rx="58.00" ry="9.90" stroke="#1070fd"/>
+    <ellipse transform="translate(50.78 -45.20) rotate(122.2)" rx="58.00" ry="8.00" stroke="#106efd"/>
+    <ellipse transform="translate(54.21 -42.92) rotate(127.2)" rx="58.00" ry="6.29" stroke="#116bfd"/>
+    <ellipse transform="translate(57.46 -40.49) rotate(132.2)" rx="58.00" ry="4.81" stroke="#1169fd"/>
+    <ellipse transform="translate(60.52 -37.92) rotate(137.2)" rx="58.00" ry="3.61" stroke="#1267fd"/>
+    <ellipse transform="translate(63.37 -35.23) rotate(142.2)" rx="58.00" ry="2.72" stroke="#1265fe"/>
+    <ellipse transform="translate(66.00 -32.42) rotate(147.2)" rx="58.00" ry="2.18" stroke="#1363fe"/>
+    <ellipse transform="translate(68.42 -29.50) rotate(152.2)" rx="58.00" ry="2.00" stroke="#1361fe"/>
+    <ellipse transform="translate(70.60 -26.48) rotate(157.2)" rx="58.00" ry="2.18" stroke="#145ffe"/>
+    <ellipse transform="translate(72.54 -23.37) rotate(162.2)" rx="58.00" ry="2.72" stroke="#145efe"/>
+    <ellipse transform="translate(74.24 -20.18) rotate(167.2)" rx="58.00" ry="3.61" stroke="#155cfe"/>
+    <ellipse transform="translate(75.68 -16.92) rotate(172.2)" rx="58.00" ry="4.81" stroke="#155afe"/>
+    <ellipse transform="translate(76.87 -13.61) rotate(177.2)" rx="58.00" ry="6.29" stroke="#1659fe"/>
+    <ellipse transform="translate(77.80 -10.25) rotate(2.2)" rx="58.00" ry="8.00" stroke="#1657fe"/>
+    <ellipse transform="translate(78.47 -6.85) rotate(7.2)" rx="58.00" ry="9.90" stroke="#1656ff"/>
+    <ellipse transform="translate(78.87 -3.43) rotate(12.2)" rx="58.00" ry="11.92" stroke="#1755ff"/>
+  </g>
 </svg>

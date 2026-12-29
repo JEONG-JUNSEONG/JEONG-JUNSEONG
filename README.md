@@ -2,66 +2,25 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/header-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="./assets/header-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <img src="./assets/header-light.svg" alt="Junseong · Computer Vision · AI Engineering" width="100%">
+  <img src="./assets/header-light.svg" alt="Junseong Jeong · Computer Vision &amp; AI Engineering" width="100%">
 </picture>
 
-<br>
+**객체 탐지와 얼굴 인식 모델을 서비스에 연결합니다.**<br>
+Python과 ONNX Runtime으로 모델을 실행하고, FastAPI로 결과를 제공합니다.
 
-<table>
-  <tr>
-    <td width="960" valign="middle">
-      <strong>이미지에서 의미를,<br>모델에서 쓸모를.</strong><br><br>
-      컴퓨터 비전과 AI 모델을<br>
-      실제로 쓰이는 도구로 연결합니다.<br><br>
-      <a href="https://github.com/JEONG-JUNSEONG?tab=repositories">Repositories ↗</a>
-    </td>
-    <td width="40%" align="center" valign="middle">
-      <img src="./assets/tractor-puppy-3d.png" alt="노란 티셔츠를 입고 주황색 경운기를 타는 강아지 3D 캐릭터" width="160">
-    </td>
-  </tr>
-</table>
+### Featured project
 
-### Focus & tools
+**[Codex Usage Tray](https://github.com/JEONG-JUNSEONG/codex-usage-tray)** &nbsp; `C#` `WPF`
 
-| | 기술과 관심사 |
-| :--- | :--- |
-| **Vision** | Python · YOLO · AdaFace · FAISS · ONNX Runtime |
-| **Services** | FastAPI · React · TypeScript |
-| **Desktop** | C# · WPF · .NET Framework |
+Windows 작업 표시줄에 Codex 주간 잔여량을 표시하는 앱입니다.<br>
+트레이 숫자를 누르면 한국 시간 기준으로 다음 초기화 시각을 보여 줍니다.
 
-### Selected repositories
+[릴리스](https://github.com/JEONG-JUNSEONG/codex-usage-tray/releases/latest) &nbsp;·&nbsp; [실행 화면](https://github.com/JEONG-JUNSEONG/codex-usage-tray/blob/main/docs/images/overview.png) &nbsp;·&nbsp; [테스트 24개](https://github.com/JEONG-JUNSEONG/codex-usage-tray/blob/main/src/Checks.cs)
 
-<a href="https://github.com/JEONG-JUNSEONG/codex-usage-tray">
-  <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/codex-tray-mobile-dark.svg">
-    <source media="(max-width: 600px)" srcset="./assets/codex-tray-mobile-light.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/codex-tray-dark.svg">
-    <img src="./assets/codex-tray-light.svg" alt="Codex Usage Tray · Codex 잔여 사용량과 한국시간 리셋 예고를 보여 주는 Windows 트레이 도구 · Personal project" width="100%">
-  </picture>
-</a>
+### Selected forks
 
-<a href="https://github.com/JEONG-JUNSEONG/AIVIS">
-  <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/aivis-mobile-dark.svg">
-    <source media="(max-width: 600px)" srcset="./assets/aivis-mobile-light.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/aivis-dark.svg">
-    <img src="./assets/aivis-light.svg" alt="AIVIS · YOLO 안전장비 및 포즈 분석과 AdaFace 얼굴 인식 · Public fork" width="100%">
-  </picture>
-</a>
+**[AIVIS](https://github.com/JEONG-JUNSEONG/AIVIS)** &nbsp; `YOLO` `AdaFace` &nbsp; [원본](https://github.com/Ihan0316/AIVIS)<br>
+영상에서 안전장비 착용 여부와 작업자 자세를 감지하고 얼굴을 인식합니다.
 
-<sub>Forked from [Ihan0316/AIVIS](https://github.com/Ihan0316/AIVIS)</sub>
-
-<a href="https://github.com/JEONG-JUNSEONG/WEAV-AI">
-  <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/weav-mobile-dark.svg">
-    <source media="(max-width: 600px)" srcset="./assets/weav-mobile-light.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/weav-dark.svg">
-    <img src="./assets/weav-light.svg" alt="WEAV AI · AI 채팅, 이미지 생성, 문서 RAG와 Studio · Public fork" width="100%">
-  </picture>
-</a>
-
-<sub>Forked from [dongbinr56-maker/WEAV-AI](https://github.com/dongbinr56-maker/WEAV-AI)</sub>
-
----
-
-<sub>Observe carefully. Build thoughtfully.</sub>
+**[WEAV AI](https://github.com/JEONG-JUNSEONG/WEAV-AI)** &nbsp; `React` `TypeScript` &nbsp; [원본](https://github.com/dongbinr56-maker/WEAV-AI)<br>
+AI 채팅과 이미지 생성을 지원하고, 문서에 질문하면 답변의 근거를 원문에 표시합니다.
