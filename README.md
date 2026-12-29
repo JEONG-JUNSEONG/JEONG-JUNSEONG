@@ -5,7 +5,7 @@
   <img src="./assets/header-light.svg" alt="Junseong Jeong · Computer Vision &amp; AI Engineering" width="100%">
 </picture>
 
-**객체 탐지와 얼굴 인식 모델을 서비스에 연결합니다.**<br>
+**객체 탐지와 얼굴 인식 서비스를 만듭니다.**<br>
 Python과 ONNX Runtime으로 모델을 실행하고, FastAPI로 결과를 제공합니다.
 
 ### Featured project
