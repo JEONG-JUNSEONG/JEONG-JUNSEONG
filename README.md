@@ -1,8 +1,13 @@
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/header-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="./assets/header-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <img src="./assets/header-light.svg" alt="Junseong Jeong · Computer Vision &amp; AI Engineering" width="100%">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/lab-mobile-dark.png">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="./assets/lab-mobile-light.png">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/lab-wide-dark.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/lab-wide-light.png">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/lab-mobile-dark.webp" type="image/webp">
+  <source media="(max-width: 600px)" srcset="./assets/lab-mobile-light.webp" type="image/webp">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/lab-wide-dark.webp" type="image/webp">
+  <source srcset="./assets/lab-wide-light.webp" type="image/webp">
+  <img src="./assets/lab-wide-light.png" alt="Junseong Jeong · Computer Vision &amp; AI Engineering — 카메라가 트랙을 달리는 주황색 차량을 추적하는 3D 애니메이션" width="100%">
 </picture>
 
 **객체 탐지와 얼굴 인식 서비스를 만듭니다.**<br>
