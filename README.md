@@ -44,10 +44,14 @@ Windows 시계 옆에 Codex 주간 잔여량을 띄워 둡니다.<br>숫자를 �
 
 <a href="https://github.com/JEONG-JUNSEONG/AIVIS">
   <picture>
-    <source media="(max-width: 680px) and (prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/aivis-dark.png" width="100%">
-    <source media="(max-width: 680px) and (prefers-reduced-motion: reduce)" srcset="./assets/aivis-light.png" width="100%">
-    <source media="(max-width: 680px) and (prefers-color-scheme: dark)" srcset="./assets/aivis-dark.webp" width="100%">
-    <source media="(max-width: 680px)" srcset="./assets/aivis-light.webp" width="100%">
+    <source media="(min-width: 681px)" srcset="./assets/aivis-light.png" width="0" height="0">
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/aivis-dark.png">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/aivis-light.png">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/aivis-dark.webp">
+    <source srcset="./assets/aivis-light.webp">
+    <img src="./assets/aivis-light.png" alt="" width="100%">
+  </picture><picture>
+    <source media="(max-width: 680px)" srcset="./assets/aivis-light.png" width="0" height="0">
     <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/aivis-dark.png">
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/aivis-light.png">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/aivis-dark.webp">
